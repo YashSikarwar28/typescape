@@ -13,7 +13,7 @@ export default defineConfig({
     {
       name: "social-preview",
       transformIndexHtml() {
-        const image = origin + "/typescape.jpg";
+        const image = origin + "/night-shift.jpg";
         return [
           { tag: "meta", attrs: { property: "og:image", content: image } },
           { tag: "meta", attrs: { name: "twitter:image", content: image } },
